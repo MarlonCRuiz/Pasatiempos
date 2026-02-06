@@ -1,0 +1,33 @@
+h1 {
+    text-align: center;
+}
+h2 {
+    text-align: center;
+}
+
+
+body {
+    color: black;
+    font-weight: bold;
+    border: dotted black 10px;
+    background-color: cyan;
+}
+
+
+header {
+    background-color: white;
+    border-color: black;
+    border-style: double;
+}
+
+main {
+    background-color: white;
+    margin: 3px;
+    border-style: double;
+}
+
+footer {
+    background-color: white;
+    margin: 3px;
+    border-style: double;
+}
